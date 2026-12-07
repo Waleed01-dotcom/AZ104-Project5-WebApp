@@ -1,0 +1,7 @@
+{
+  "name": "az104-project5",
+  "version": "1.0.0",
+  "scripts": {
+    "start": "node index.js"
+  }
+}
